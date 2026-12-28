@@ -6,4 +6,5 @@
 
 ## Tài liệu & Demo
 - [Báo cáo Thực tập cơ sở 2 (PDF)](TTCS2_NguyenBaoQuoc_DT070238.pdf)
-- [Video test phần cứng trên Oscilloscope](LINK_YOUTUBE_HOAC_DRIVE_CUA_BAN)
+## Video Demo trên Oscilloscope
+https://github.com/nbaoquoc05/Baocao_TTCS2/issues/1#issue-7327155373
