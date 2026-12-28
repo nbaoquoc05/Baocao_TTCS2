@@ -5,5 +5,5 @@
 **Giảng viên hướng dẫn:** Ths. Nguyễn Thanh Ngọc  
 
 ## Tài liệu & Demo
-- [Báo cáo Thực tập cơ sở 2 (PDF)](./bao_cao_spi_dac_mcp4921.pdf)
+- [Báo cáo Thực tập cơ sở 2 (PDF)](TTCS2_NguyenBaoQuoc_DT070238.pdf)
 - [Video test phần cứng trên Oscilloscope](LINK_YOUTUBE_HOAC_DRIVE_CUA_BAN)
